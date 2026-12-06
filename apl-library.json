@@ -1,0 +1,20 @@
+{
+  "name": "esdk_obs_python",
+  "package": "esdk-obs-python",
+  "version": "1.0.0",
+  "title": "مكتبة esdk_obs_python — مكتبة obs للغة APL للغة APL",
+  "description": "مكتبة obs للغة APL. كلمات عربية للغة APL تلف حزمة obs.",
+  "entry": "esdk_obs_python_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "esdk-obs-python"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "esdk_obs_python"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-esdk_obs_python"
+}
